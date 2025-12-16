@@ -1,0 +1,5 @@
+---- Test Otomasyon Sonuçları ----
+Test 1: Generic Sınıf - BAŞARILI
+Test 2: Koşullu Arama - BAŞARILI
+Test 3: Stream API Arama - BAŞARILI
+---- Test Tamamlandı ----

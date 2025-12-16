@@ -1,0 +1,5 @@
+---- Test Başladı ----
+Adım 1: Ana Sayfa Açıldı
+Adım 2: Login butonu tıklandı
+Adım 3: Kullanıcı bilgileri girildi, giriş yapıldı, test başarılı
+-------- TEST BITTI -------

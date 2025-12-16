@@ -1,0 +1,4 @@
+------ NIO ile test başladı -------
+Adım 1 : Başarılı
+Adım 2 : Başarılı
+TEST BITTI
